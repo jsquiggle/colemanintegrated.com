@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-11-29T07:45:50Z",
+  "updated": "2026-11-29T16:36:10Z",
   "items": [
+    {
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "pubDate": "Sun, 29 Nov 2026 10:16:42 -0500"
+    },
+    {
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500"
+    },
     {
       "title": "College Board confirms data breach after unauthorized password changes",
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -51,16 +61,6 @@
       "title": "Drupal warns of new site takeover flaw exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
       "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500"
-    },
-    {
-      "title": "SAP confirms security incident after suspicious GitHub activity",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
-      "pubDate": "Fri, 27 Nov 2026 04:56:36 -0500"
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
-      "pubDate": "Fri, 27 Nov 2026 04:08:16 -0500"
     }
   ]
 }
