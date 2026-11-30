@@ -1,7 +1,32 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-11-30T03:52:19Z",
+  "updated": "2026-11-30T14:41:44Z",
   "items": [
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "pubDate": "Mon, 30 Nov 2026 08:08:08 -0500"
+    },
+    {
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "pubDate": "Mon, 30 Nov 2026 07:39:54 -0500"
+    },
+    {
+      "title": "Com group leader gets 14.5 years for blackmailing young girls",
+      "link": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "pubDate": "Mon, 30 Nov 2026 06:24:10 -0500"
+    },
+    {
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "pubDate": "Mon, 30 Nov 2026 05:10:14 -0500"
+    },
+    {
+      "title": "easyDNS data breach exposes customer personal info, AWS keys",
+      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "pubDate": "Mon, 30 Nov 2026 03:53:56 -0500"
+    },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
@@ -36,31 +61,6 @@
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
       "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
       "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "link": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "pubDate": "Fri, 27 Nov 2026 10:09:40 -0500"
-    },
-    {
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "link": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "pubDate": "Fri, 27 Nov 2026 10:00:10 -0500"
-    },
-    {
-      "title": "Malwarebytes Antivirus: Get 50% off during Black Friday 2026",
-      "link": "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
-      "pubDate": "Fri, 27 Nov 2026 09:22:06 -0500"
-    },
-    {
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "pubDate": "Fri, 27 Nov 2026 06:18:36 -0500"
-    },
-    {
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "pubDate": "Fri, 27 Nov 2026 05:10:15 -0500"
     }
   ]
 }
