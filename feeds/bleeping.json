@@ -1,7 +1,32 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-11-30T14:41:44Z",
+  "updated": "2026-12-01T05:16:50Z",
   "items": [
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "pubDate": "Mon, 30 Nov 2026 18:16:29 -0500"
+    },
+    {
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "pubDate": "Mon, 30 Nov 2026 16:26:26 -0500"
+    },
+    {
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "pubDate": "Mon, 30 Nov 2026 15:18:59 -0500"
+    },
+    {
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "pubDate": "Mon, 30 Nov 2026 11:20:14 -0500"
+    },
+    {
+      "title": "AI agents can cut security corners\u2014and you wouldn\u2019t even notice",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "pubDate": "Mon, 30 Nov 2026 10:01:11 -0500"
+    },
     {
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
@@ -36,31 +61,6 @@
       "title": "Webz.io launches self-service dark web APIs with free monthly credits",
       "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
       "pubDate": "Sun, 29 Nov 2026 09:20:29 -0500"
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "pubDate": "Sat, 28 Nov 2026 12:45:59 -0500"
-    },
-    {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "pubDate": "Sat, 28 Nov 2026 10:32:49 -0500"
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "pubDate": "Fri, 27 Nov 2026 14:26:04 -0500"
-    },
-    {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "pubDate": "Fri, 27 Nov 2026 13:57:42 -0500"
-    },
-    {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "link": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "pubDate": "Fri, 27 Nov 2026 12:06:13 -0500"
     }
   ]
 }
