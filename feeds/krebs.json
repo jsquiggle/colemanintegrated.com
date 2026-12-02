@@ -1,7 +1,12 @@
 {
   "source": "https://krebsonsecurity.com/feed/",
-  "updated": "2026-12-02T00:04:17Z",
+  "updated": "2026-12-02T21:46:52Z",
   "items": [
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "pubDate": "Wed, 02 Dec 2026 15:17:48 +0000"
+    },
     {
       "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
       "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
@@ -46,11 +51,6 @@
       "title": "U.K. Sanctions Cryptomus for RU Money Laundering",
       "link": "https://krebsonsecurity.com/2026/10/u-k-sanctions-cryptomus-for-ru-money-laundering/",
       "pubDate": "Wed, 14 Oct 2026 14:22:49 +0000"
-    },
-    {
-      "title": "Microsoft Patches More Than 1,400 Security Flaws",
-      "link": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
-      "pubDate": "Tue, 13 Oct 2026 23:24:53 +0000"
     }
   ]
 }
