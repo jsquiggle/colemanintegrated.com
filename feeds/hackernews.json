@@ -1,66 +1,66 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-02T21:46:52Z",
+  "updated": "2026-12-03T21:14:44Z",
   "items": [
+    {
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "pubDate": "Thu, 03 Dec 2026 23:13:10 +0530"
+    },
+    {
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "pubDate": "Thu, 03 Dec 2026 22:54:41 +0530"
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "pubDate": "Thu, 03 Dec 2026 22:34:49 +0530"
+    },
+    {
+      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "pubDate": "Thu, 03 Dec 2026 19:43:09 +0530"
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "pubDate": "Thu, 03 Dec 2026 18:04:55 +0530"
+    },
+    {
+      "title": "Patches Take Weeks, Here's What to Do Until Then",
+      "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "pubDate": "Thu, 03 Dec 2026 17:33:32 +0530"
+    },
+    {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "pubDate": "Thu, 03 Dec 2026 15:03:45 +0530"
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "pubDate": "Thu, 03 Dec 2026 14:26:46 +0530"
+    },
+    {
+      "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "pubDate": "Thu, 03 Dec 2026 12:33:36 +0530"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "pubDate": "Thu, 03 Dec 2026 12:14:42 +0530"
+    },
+    {
+      "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "pubDate": "Thu, 03 Dec 2026 11:14:47 +0530"
+    },
     {
       "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
       "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
       "pubDate": "Wed, 02 Dec 2026 21:00:43 +0530"
-    },
-    {
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "pubDate": "Wed, 02 Dec 2026 20:27:04 +0530"
-    },
-    {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "pubDate": "Wed, 02 Dec 2026 19:00:23 +0530"
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "pubDate": "Wed, 02 Dec 2026 17:00:00 +0530"
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "pubDate": "Wed, 02 Dec 2026 14:56:17 +0530"
-    },
-    {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "pubDate": "Wed, 02 Dec 2026 11:52:12 +0530"
-    },
-    {
-      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-      "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
-      "pubDate": "Tue, 01 Dec 2026 22:20:26 +0530"
-    },
-    {
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "pubDate": "Tue, 01 Dec 2026 22:01:45 +0530"
-    },
-    {
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "pubDate": "Tue, 01 Dec 2026 21:10:23 +0530"
-    },
-    {
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "pubDate": "Tue, 01 Dec 2026 18:06:27 +0530"
-    },
-    {
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "pubDate": "Tue, 01 Dec 2026 17:03:30 +0530"
-    },
-    {
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "pubDate": "Tue, 01 Dec 2026 15:53:27 +0530"
     }
   ]
 }

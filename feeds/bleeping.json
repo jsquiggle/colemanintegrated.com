@@ -1,7 +1,57 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-02T21:46:52Z",
+  "updated": "2026-12-03T21:14:44Z",
   "items": [
+    {
+      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "pubDate": "Thu, 03 Dec 2026 16:04:26 -0500"
+    },
+    {
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "pubDate": "Thu, 03 Dec 2026 14:21:39 -0500"
+    },
+    {
+      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "pubDate": "Thu, 03 Dec 2026 09:14:17 -0500"
+    },
+    {
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500"
+    },
+    {
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "pubDate": "Thu, 03 Dec 2026 06:33:14 -0500"
+    },
+    {
+      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "pubDate": "Thu, 03 Dec 2026 05:20:08 -0500"
+    },
+    {
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "pubDate": "Thu, 03 Dec 2026 04:08:34 -0500"
+    },
+    {
+      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "pubDate": "Thu, 03 Dec 2026 02:25:58 -0500"
+    },
+    {
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "pubDate": "Wed, 02 Dec 2026 17:32:39 -0500"
+    },
     {
       "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
       "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
@@ -11,56 +61,6 @@
       "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
       "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
       "pubDate": "Wed, 02 Dec 2026 15:57:23 -0500"
-    },
-    {
-      "title": "AI pentest tool used to breach ISP\u2019s Linux servers, steal customer data",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-      "pubDate": "Wed, 02 Dec 2026 14:30:57 -0500"
-    },
-    {
-      "title": "Foxconn confirms security breach after hackers demand $15 million",
-      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
-      "pubDate": "Wed, 02 Dec 2026 14:28:48 -0500"
-    },
-    {
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "pubDate": "Wed, 02 Dec 2026 12:18:56 -0500"
-    },
-    {
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "pubDate": "Wed, 02 Dec 2026 11:06:23 -0500"
-    },
-    {
-      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
-      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
-      "pubDate": "Wed, 02 Dec 2026 08:05:42 -0500"
-    },
-    {
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "link": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "pubDate": "Wed, 02 Dec 2026 06:31:04 -0500"
-    },
-    {
-      "title": "FBI warns of scammers impersonating European venture capitalists",
-      "link": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
-      "pubDate": "Wed, 02 Dec 2026 05:16:28 -0500"
-    },
-    {
-      "title": "Google upgrades Android security and scam protection features",
-      "link": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
-      "pubDate": "Wed, 02 Dec 2026 03:54:02 -0500"
-    },
-    {
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "pubDate": "Tue, 01 Dec 2026 16:59:05 -0500"
-    },
-    {
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "pubDate": "Tue, 01 Dec 2026 15:35:25 -0500"
     }
   ]
 }
