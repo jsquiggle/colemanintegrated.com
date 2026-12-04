@@ -1,7 +1,37 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-04T10:42:48Z",
+  "updated": "2026-12-04T19:30:09Z",
   "items": [
+    {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500"
+    },
+    {
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500"
+    },
+    {
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "pubDate": "Fri, 04 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "pubDate": "Fri, 04 Dec 2026 09:15:23 -0500"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "pubDate": "Fri, 04 Dec 2026 08:05:24 -0500"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "pubDate": "Fri, 04 Dec 2026 05:50:25 -0500"
+    },
     {
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
@@ -31,36 +61,6 @@
       "title": "American Bar Association battles AI-powered cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
       "pubDate": "Thu, 03 Dec 2026 16:39:06 -0500"
-    },
-    {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "pubDate": "Thu, 03 Dec 2026 16:04:26 -0500"
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-      "pubDate": "Thu, 03 Dec 2026 14:21:39 -0500"
-    },
-    {
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-      "link": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "pubDate": "Thu, 03 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "link": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "pubDate": "Thu, 03 Dec 2026 09:14:17 -0500"
-    },
-    {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "pubDate": "Thu, 03 Dec 2026 08:30:00 -0500"
-    },
-    {
-      "title": "UK announces ransomware payment ban for public sector orgs",
-      "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
-      "pubDate": "Thu, 03 Dec 2026 06:33:14 -0500"
     }
   ]
 }
