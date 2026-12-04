@@ -1,14 +1,44 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-03T21:14:44Z",
+  "updated": "2026-12-04T10:42:48Z",
   "items": [
+    {
+      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500"
+    },
+    {
+      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "pubDate": "Fri, 04 Dec 2026 03:38:40 -0500"
+    },
+    {
+      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "pubDate": "Fri, 04 Dec 2026 02:37:14 -0500"
+    },
+    {
+      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "pubDate": "Thu, 03 Dec 2026 20:08:48 -0500"
+    },
+    {
+      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "pubDate": "Thu, 03 Dec 2026 17:14:03 -0500"
+    },
+    {
+      "title": "American Bar Association battles AI-powered cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "pubDate": "Thu, 03 Dec 2026 16:39:06 -0500"
+    },
     {
       "title": "Critical vBulletin flaw lets attackers run commands without logging in",
       "link": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
       "pubDate": "Thu, 03 Dec 2026 16:04:26 -0500"
     },
     {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
       "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
       "pubDate": "Thu, 03 Dec 2026 14:21:39 -0500"
     },
@@ -31,36 +61,6 @@
       "title": "UK announces ransomware payment ban for public sector orgs",
       "link": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "pubDate": "Thu, 03 Dec 2026 06:33:14 -0500"
-    },
-    {
-      "title": "Microsoft: November Windows updates break Autodesk cloud sync",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-      "pubDate": "Thu, 03 Dec 2026 05:20:08 -0500"
-    },
-    {
-      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
-      "pubDate": "Thu, 03 Dec 2026 04:08:34 -0500"
-    },
-    {
-      "title": "Microsoft: Recent Windows updates cause boot issues on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-      "pubDate": "Thu, 03 Dec 2026 02:25:58 -0500"
-    },
-    {
-      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
-      "pubDate": "Wed, 02 Dec 2026 17:32:39 -0500"
-    },
-    {
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "pubDate": "Wed, 02 Dec 2026 16:06:22 -0500"
-    },
-    {
-      "title": "New TZRat Android malware silently livestreams victims\u2019 screens",
-      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-      "pubDate": "Wed, 02 Dec 2026 15:57:23 -0500"
     }
   ]
 }
