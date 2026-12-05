@@ -1,7 +1,17 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-05T01:59:32Z",
+  "updated": "2026-12-05T10:17:27Z",
   "items": [
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530"
+    },
+    {
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "pubDate": "Sat, 05 Dec 2026 11:21:09 +0530"
+    },
     {
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
       "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
@@ -51,16 +61,6 @@
       "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
       "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
       "pubDate": "Thu, 03 Dec 2026 23:15:35 +0530"
-    },
-    {
-      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-      "pubDate": "Thu, 03 Dec 2026 23:13:10 +0530"
-    },
-    {
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "pubDate": "Thu, 03 Dec 2026 22:54:41 +0530"
     }
   ]
 }
