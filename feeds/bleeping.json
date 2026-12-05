@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-04T19:30:09Z",
+  "updated": "2026-12-05T01:59:32Z",
   "items": [
+    {
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500"
+    },
     {
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
       "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
@@ -56,11 +61,6 @@
       "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
       "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
       "pubDate": "Thu, 03 Dec 2026 17:14:03 -0500"
-    },
-    {
-      "title": "American Bar Association battles AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-      "pubDate": "Thu, 03 Dec 2026 16:39:06 -0500"
     }
   ]
 }
