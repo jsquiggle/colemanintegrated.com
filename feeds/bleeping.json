@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-05T10:17:27Z",
+  "updated": "2026-12-05T18:50:31Z",
   "items": [
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "pubDate": "Sat, 05 Dec 2026 10:05:15 -0500"
+    },
+    {
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "pubDate": "Sat, 05 Dec 2026 09:10:19 -0500"
+    },
     {
       "title": "G.SKILL website hacked to distribute malware in software downloads",
       "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -51,16 +61,6 @@
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
       "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "pubDate": "Fri, 04 Dec 2026 02:37:14 -0500"
-    },
-    {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "pubDate": "Thu, 03 Dec 2026 20:08:48 -0500"
-    },
-    {
-      "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-      "pubDate": "Thu, 03 Dec 2026 17:14:03 -0500"
     }
   ]
 }
