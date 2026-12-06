@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-05T18:50:31Z",
+  "updated": "2026-12-06T00:39:41Z",
   "items": [
+    {
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500"
+    },
+    {
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500"
+    },
     {
       "title": "GL.iNet admits using reverse shells on routers during breach response",
       "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -51,16 +61,6 @@
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500"
-    },
-    {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-      "pubDate": "Fri, 04 Dec 2026 03:38:40 -0500"
-    },
-    {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-      "pubDate": "Fri, 04 Dec 2026 02:37:14 -0500"
     }
   ]
 }

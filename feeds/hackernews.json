@@ -1,7 +1,12 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-05T18:50:31Z",
+  "updated": "2026-12-06T00:39:41Z",
   "items": [
+    {
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "pubDate": "Sat, 05 Dec 2026 23:42:30 +0530"
+    },
     {
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
@@ -56,11 +61,6 @@
       "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
       "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
       "pubDate": "Fri, 04 Dec 2026 12:56:58 +0530"
-    },
-    {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "pubDate": "Fri, 04 Dec 2026 12:38:57 +0530"
     }
   ]
 }
