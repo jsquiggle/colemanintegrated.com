@@ -1,7 +1,27 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-06T17:18:37Z",
+  "updated": "2026-12-06T23:28:58Z",
   "items": [
+    {
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500"
+    },
+    {
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "pubDate": "Sun, 06 Dec 2026 16:01:30 -0500"
+    },
+    {
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "pubDate": "Sun, 06 Dec 2026 13:36:49 -0500"
+    },
+    {
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "pubDate": "Sun, 06 Dec 2026 12:23:14 -0500"
+    },
     {
       "title": "Monash IVF data breach exposes fertility, patient data",
       "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
@@ -41,26 +61,6 @@
       "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
       "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
       "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500"
-    },
-    {
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "pubDate": "Fri, 04 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-      "pubDate": "Fri, 04 Dec 2026 09:15:23 -0500"
-    },
-    {
-      "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "link": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-      "pubDate": "Fri, 04 Dec 2026 08:05:24 -0500"
-    },
-    {
-      "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-      "pubDate": "Fri, 04 Dec 2026 05:50:25 -0500"
     }
   ]
 }
