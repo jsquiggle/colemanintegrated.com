@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-06T08:21:44Z",
+  "updated": "2026-12-06T17:18:37Z",
   "items": [
+    {
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "pubDate": "Sun, 06 Dec 2026 10:13:25 -0500"
+    },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -56,11 +61,6 @@
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "pubDate": "Fri, 04 Dec 2026 05:50:25 -0500"
-    },
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "pubDate": "Fri, 04 Dec 2026 04:44:22 -0500"
     }
   ]
 }
