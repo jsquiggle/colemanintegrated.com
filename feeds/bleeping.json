@@ -1,7 +1,37 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-07T04:24:59Z",
+  "updated": "2026-12-07T15:53:23Z",
   "items": [
+    {
+      "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "pubDate": "Mon, 07 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "title": "DoorDash hack allegedly exposed 274 million email addresses",
+      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "pubDate": "Mon, 07 Dec 2026 09:51:42 -0500"
+    },
+    {
+      "title": "TeamViewer urges customers to patch max severity RCE chain",
+      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "pubDate": "Mon, 07 Dec 2026 07:21:42 -0500"
+    },
+    {
+      "title": "NRG Energy discloses data breach exposing customer information",
+      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "pubDate": "Mon, 07 Dec 2026 06:18:27 -0500"
+    },
+    {
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "pubDate": "Mon, 07 Dec 2026 04:34:17 -0500"
+    },
+    {
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "pubDate": "Mon, 07 Dec 2026 03:30:41 -0500"
+    },
     {
       "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
       "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -31,36 +61,6 @@
       "title": "Mixpanel discloses new security breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "pubDate": "Sat, 05 Dec 2026 15:33:30 -0500"
-    },
-    {
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "pubDate": "Sat, 05 Dec 2026 14:29:11 -0500"
-    },
-    {
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "pubDate": "Sat, 05 Dec 2026 10:05:15 -0500"
-    },
-    {
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "pubDate": "Sat, 05 Dec 2026 09:10:19 -0500"
-    },
-    {
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "pubDate": "Fri, 04 Dec 2026 16:56:42 -0500"
-    },
-    {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "pubDate": "Fri, 04 Dec 2026 14:18:19 -0500"
-    },
-    {
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "pubDate": "Fri, 04 Dec 2026 13:09:49 -0500"
     }
   ]
 }
