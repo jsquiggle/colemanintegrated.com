@@ -1,7 +1,32 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-08T04:42:41Z",
+  "updated": "2026-12-08T16:03:32Z",
   "items": [
+    {
+      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "pubDate": "Tue, 08 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "pubDate": "Tue, 08 Dec 2026 06:35:20 -0500"
+    },
+    {
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "pubDate": "Tue, 08 Dec 2026 04:57:06 -0500"
+    },
+    {
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "pubDate": "Tue, 08 Dec 2026 03:38:40 -0500"
+    },
+    {
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "pubDate": "Tue, 08 Dec 2026 02:36:09 -0500"
+    },
     {
       "title": "AARP takes systems offline over AI-related security concerns",
       "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
@@ -36,31 +61,6 @@
       "title": "DoorDash hack allegedly exposed 274 million email addresses",
       "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
       "pubDate": "Mon, 07 Dec 2026 09:51:42 -0500"
-    },
-    {
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "pubDate": "Mon, 07 Dec 2026 07:21:42 -0500"
-    },
-    {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "pubDate": "Mon, 07 Dec 2026 06:18:27 -0500"
-    },
-    {
-      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
-      "pubDate": "Mon, 07 Dec 2026 04:34:17 -0500"
-    },
-    {
-      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
-      "pubDate": "Mon, 07 Dec 2026 03:30:41 -0500"
-    },
-    {
-      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "pubDate": "Sun, 06 Dec 2026 16:27:55 -0500"
     }
   ]
 }
