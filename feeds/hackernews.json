@@ -1,7 +1,17 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-07T15:53:23Z",
+  "updated": "2026-12-08T04:42:41Z",
   "items": [
+    {
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "pubDate": "Mon, 07 Dec 2026 23:20:04 +0530"
+    },
+    {
+      "title": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "pubDate": "Mon, 07 Dec 2026 21:42:42 +0530"
+    },
     {
       "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
       "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
@@ -51,16 +61,6 @@
       "title": "The State of Cybersecurity in the Age of AI",
       "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
       "pubDate": "Sat, 05 Dec 2026 16:46:48 +0530"
-    },
-    {
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "pubDate": "Sat, 05 Dec 2026 16:34:59 +0530"
-    },
-    {
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "pubDate": "Sat, 05 Dec 2026 11:25:22 +0530"
     }
   ]
 }
