@@ -1,66 +1,66 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-10T05:07:29Z",
+  "updated": "2026-12-10T21:05:39Z",
   "items": [
+    {
+      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "pubDate": "Thu, 10 Dec 2026 15:18:19 -0500"
+    },
+    {
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "pubDate": "Thu, 10 Dec 2026 14:39:59 -0500"
+    },
+    {
+      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
+      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
+      "pubDate": "Thu, 10 Dec 2026 12:28:06 -0500"
+    },
+    {
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "pubDate": "Thu, 10 Dec 2026 12:14:11 -0500"
+    },
+    {
+      "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+      "pubDate": "Thu, 10 Dec 2026 09:04:41 -0500"
+    },
+    {
+      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
+      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
+      "pubDate": "Thu, 10 Dec 2026 07:15:11 -0500"
+    },
+    {
+      "title": "Microsoft fixes printing issues triggered by security updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
+      "pubDate": "Thu, 10 Dec 2026 05:52:26 -0500"
+    },
+    {
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "pubDate": "Thu, 10 Dec 2026 04:44:22 -0500"
+    },
+    {
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "pubDate": "Thu, 10 Dec 2026 03:40:20 -0500"
+    },
+    {
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "pubDate": "Thu, 10 Dec 2026 03:01:11 -0500"
+    },
+    {
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "pubDate": "Thu, 10 Dec 2026 02:35:31 -0500"
+    },
     {
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
       "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "pubDate": "Wed, 09 Dec 2026 18:05:10 -0500"
-    },
-    {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-      "pubDate": "Wed, 09 Dec 2026 15:57:15 -0500"
-    },
-    {
-      "title": "ClickFix attacks install OpenCode AI agent to steal victim\u2019s data",
-      "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-      "pubDate": "Wed, 09 Dec 2026 15:11:08 -0500"
-    },
-    {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "pubDate": "Wed, 09 Dec 2026 10:52:58 -0500"
-    },
-    {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-      "pubDate": "Wed, 09 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-      "pubDate": "Wed, 09 Dec 2026 06:56:28 -0500"
-    },
-    {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
-      "pubDate": "Wed, 09 Dec 2026 06:00:00 -0500"
-    },
-    {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "pubDate": "Wed, 09 Dec 2026 05:50:25 -0500"
-    },
-    {
-      "title": "Microsoft fixes boot issues caused by recent Windows updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-      "pubDate": "Wed, 09 Dec 2026 04:44:22 -0500"
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "pubDate": "Wed, 09 Dec 2026 04:00:37 -0500"
-    },
-    {
-      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-      "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-      "pubDate": "Wed, 09 Dec 2026 03:25:38 -0500"
-    },
-    {
-      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-      "pubDate": "Tue, 08 Dec 2026 17:56:57 -0500"
     }
   ]
 }
