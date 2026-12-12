@@ -1,7 +1,47 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-11T10:58:13Z",
+  "updated": "2026-12-12T03:56:33Z",
   "items": [
+    {
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+      "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "pubDate": "Fri, 11 Dec 2026 15:16:48 -0500"
+    },
+    {
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "pubDate": "Fri, 11 Dec 2026 14:28:28 -0500"
+    },
+    {
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "pubDate": "Fri, 11 Dec 2026 13:20:25 -0500"
+    },
+    {
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "pubDate": "Fri, 11 Dec 2026 12:48:35 -0500"
+    },
+    {
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "pubDate": "Fri, 11 Dec 2026 12:30:58 -0500"
+    },
+    {
+      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "pubDate": "Fri, 11 Dec 2026 12:09:20 -0500"
+    },
+    {
+      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "pubDate": "Fri, 11 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "pubDate": "Fri, 11 Dec 2026 05:58:58 -0500"
+    },
     {
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
@@ -21,46 +61,6 @@
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
       "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
       "pubDate": "Thu, 10 Dec 2026 18:15:51 -0500"
-    },
-    {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-      "pubDate": "Thu, 10 Dec 2026 17:37:40 -0500"
-    },
-    {
-      "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-      "link": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-      "pubDate": "Thu, 10 Dec 2026 16:38:10 -0500"
-    },
-    {
-      "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-      "pubDate": "Thu, 10 Dec 2026 15:18:19 -0500"
-    },
-    {
-      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "link": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-      "pubDate": "Thu, 10 Dec 2026 14:39:59 -0500"
-    },
-    {
-      "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-      "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-      "pubDate": "Thu, 10 Dec 2026 12:28:06 -0500"
-    },
-    {
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "pubDate": "Thu, 10 Dec 2026 12:14:11 -0500"
-    },
-    {
-      "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "pubDate": "Thu, 10 Dec 2026 09:04:41 -0500"
-    },
-    {
-      "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-      "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-      "pubDate": "Thu, 10 Dec 2026 07:15:11 -0500"
     }
   ]
 }
