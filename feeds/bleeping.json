@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-12T03:56:33Z",
+  "updated": "2026-12-12T19:09:42Z",
   "items": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "pubDate": "Sat, 12 Dec 2026 12:50:56 -0500"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "pubDate": "Sat, 12 Dec 2026 10:16:54 -0500"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "pubDate": "Sat, 12 Dec 2026 09:10:19 -0500"
+    },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
       "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -46,21 +61,6 @@
       "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
       "pubDate": "Fri, 11 Dec 2026 04:34:17 -0500"
-    },
-    {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "pubDate": "Fri, 11 Dec 2026 03:23:15 -0500"
-    },
-    {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "pubDate": "Fri, 11 Dec 2026 02:04:46 -0500"
-    },
-    {
-      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-      "pubDate": "Thu, 10 Dec 2026 18:15:51 -0500"
     }
   ]
 }
