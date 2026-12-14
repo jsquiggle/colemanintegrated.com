@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-13T23:56:37Z",
+  "updated": "2026-12-14T11:53:25Z",
   "items": [
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "pubDate": "Mon, 14 Dec 2026 06:46:23 -0500"
+    },
+    {
+      "title": "Deloitte discloses data breach affecting employee payroll info",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+      "pubDate": "Mon, 14 Dec 2026 05:40:07 -0500"
+    },
+    {
+      "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+      "pubDate": "Mon, 14 Dec 2026 03:44:29 -0500"
+    },
     {
       "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
       "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -46,21 +61,6 @@
       "title": "FL Studio tells users 'please update' to fix code execution flaw",
       "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
       "pubDate": "Fri, 11 Dec 2026 12:30:58 -0500"
-    },
-    {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "pubDate": "Fri, 11 Dec 2026 12:09:20 -0500"
-    },
-    {
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "pubDate": "Fri, 11 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "pubDate": "Fri, 11 Dec 2026 05:58:58 -0500"
     }
   ]
 }
