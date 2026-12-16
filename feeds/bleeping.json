@@ -1,7 +1,42 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-16T04:27:14Z",
+  "updated": "2026-12-16T15:31:29Z",
   "items": [
+    {
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "pubDate": "Wed, 16 Dec 2026 10:28:51 -0500"
+    },
+    {
+      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
+      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "pubDate": "Wed, 16 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "pubDate": "Wed, 16 Dec 2026 08:01:09 -0500"
+    },
+    {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "pubDate": "Wed, 16 Dec 2026 05:54:04 -0500"
+    },
+    {
+      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "pubDate": "Wed, 16 Dec 2026 04:34:00 -0500"
+    },
+    {
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "pubDate": "Wed, 16 Dec 2026 03:29:14 -0500"
+    },
+    {
+      "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "pubDate": "Wed, 16 Dec 2026 02:19:18 -0500"
+    },
     {
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
@@ -14,7 +49,7 @@
     },
     {
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "pubDate": "Tue, 15 Dec 2026 11:18:25 -0500"
     },
     {
@@ -26,41 +61,6 @@
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
       "pubDate": "Tue, 15 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-      "pubDate": "Tue, 15 Dec 2026 06:14:19 -0500"
-    },
-    {
-      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-      "pubDate": "Tue, 15 Dec 2026 04:54:27 -0500"
-    },
-    {
-      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-      "pubDate": "Tue, 15 Dec 2026 03:55:30 -0500"
-    },
-    {
-      "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-      "pubDate": "Tue, 15 Dec 2026 03:47:51 -0500"
-    },
-    {
-      "title": "Barnes & Noble discloses data breach exposing customer info",
-      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-      "pubDate": "Tue, 15 Dec 2026 02:29:12 -0500"
-    },
-    {
-      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-      "pubDate": "Mon, 14 Dec 2026 16:56:54 -0500"
-    },
-    {
-      "title": "Official Windows Mailbird installer compromised to push malware",
-      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-      "pubDate": "Mon, 14 Dec 2026 15:59:49 -0500"
     }
   ]
 }
