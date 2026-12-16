@@ -1,7 +1,42 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-15T09:05:09Z",
+  "updated": "2026-12-16T04:27:14Z",
   "items": [
+    {
+      "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "pubDate": "Tue, 15 Dec 2026 15:53:52 -0500"
+    },
+    {
+      "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "pubDate": "Tue, 15 Dec 2026 15:00:03 -0500"
+    },
+    {
+      "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "pubDate": "Tue, 15 Dec 2026 11:18:25 -0500"
+    },
+    {
+      "title": "Trend Micro discloses data breach after NemesIIS attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "pubDate": "Tue, 15 Dec 2026 11:00:30 -0500"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "pubDate": "Tue, 15 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "pubDate": "Tue, 15 Dec 2026 06:14:19 -0500"
+    },
+    {
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "pubDate": "Tue, 15 Dec 2026 04:54:27 -0500"
+    },
     {
       "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
@@ -26,41 +61,6 @@
       "title": "Official Windows Mailbird installer compromised to push malware",
       "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
       "pubDate": "Mon, 14 Dec 2026 15:59:49 -0500"
-    },
-    {
-      "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-      "pubDate": "Mon, 14 Dec 2026 14:32:22 -0500"
-    },
-    {
-      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-      "pubDate": "Mon, 14 Dec 2026 11:36:17 -0500"
-    },
-    {
-      "title": "Backup is now a security control: Building the 2027 MSP stack",
-      "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-      "pubDate": "Mon, 14 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "pubDate": "Mon, 14 Dec 2026 09:04:56 -0500"
-    },
-    {
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "pubDate": "Mon, 14 Dec 2026 07:53:26 -0500"
-    },
-    {
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "pubDate": "Mon, 14 Dec 2026 06:46:23 -0500"
-    },
-    {
-      "title": "Deloitte discloses data breach affecting employee payroll info",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-      "pubDate": "Mon, 14 Dec 2026 05:40:07 -0500"
     }
   ]
 }
