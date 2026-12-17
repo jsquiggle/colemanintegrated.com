@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-17T20:06:47Z",
+  "updated": "2026-12-17T23:43:11Z",
   "items": [
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "pubDate": "Thu, 17 Dec 2026 15:19:23 -0500"
+    },
     {
       "title": "Redis suffers security breach exposing customer database backups",
       "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
@@ -56,11 +61,6 @@
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "pubDate": "Wed, 16 Dec 2026 20:34:34 -0500"
-    },
-    {
-      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-      "pubDate": "Wed, 16 Dec 2026 17:32:21 -0500"
     }
   ]
 }
