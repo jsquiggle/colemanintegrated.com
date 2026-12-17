@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-16T22:49:11Z",
+  "updated": "2026-12-17T02:55:17Z",
   "items": [
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "pubDate": "Wed, 16 Dec 2026 20:34:34 -0500"
+    },
     {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
       "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
@@ -56,11 +61,6 @@
       "title": "Microsoft fixes Windows Hello issues caused by December updates",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
       "pubDate": "Wed, 16 Dec 2026 05:54:04 -0500"
-    },
-    {
-      "title": "Allstate blames service disruptions on AI-driven cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
-      "pubDate": "Wed, 16 Dec 2026 04:34:00 -0500"
     }
   ]
 }
