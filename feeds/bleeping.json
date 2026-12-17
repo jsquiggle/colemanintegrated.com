@@ -1,7 +1,42 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-17T09:00:50Z",
+  "updated": "2026-12-17T15:55:08Z",
   "items": [
+    {
+      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "pubDate": "Thu, 17 Dec 2026 10:29:51 -0500"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "pubDate": "Thu, 17 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "pubDate": "Thu, 17 Dec 2026 09:27:54 -0500"
+    },
+    {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "pubDate": "Thu, 17 Dec 2026 08:24:48 -0500"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "pubDate": "Thu, 17 Dec 2026 07:21:42 -0500"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "pubDate": "Thu, 17 Dec 2026 06:19:46 -0500"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500"
+    },
     {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
@@ -26,41 +61,6 @@
       "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
       "pubDate": "Wed, 16 Dec 2026 15:42:34 -0500"
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "pubDate": "Wed, 16 Dec 2026 14:04:36 -0500"
-    },
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "pubDate": "Wed, 16 Dec 2026 13:15:05 -0500"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "pubDate": "Wed, 16 Dec 2026 11:46:07 -0500"
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "pubDate": "Wed, 16 Dec 2026 10:28:51 -0500"
-    },
-    {
-      "title": "The Real Challenge Isn\u2019t the Deadline; It\u2019s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "pubDate": "Wed, 16 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "pubDate": "Wed, 16 Dec 2026 08:01:09 -0500"
-    },
-    {
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "pubDate": "Wed, 16 Dec 2026 05:54:04 -0500"
     }
   ]
 }
