@@ -1,9 +1,14 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-17T15:55:08Z",
+  "updated": "2026-12-17T20:06:47Z",
   "items": [
     {
-      "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "pubDate": "Fri, 18 Dec 2026 00:25:47 +0530"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
       "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
       "pubDate": "Thu, 17 Dec 2026 20:25:00 +0530"
     },
@@ -56,11 +61,6 @@
       "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
       "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
       "pubDate": "Thu, 17 Dec 2026 13:31:26 +0530"
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "pubDate": "Thu, 17 Dec 2026 12:44:15 +0530"
     }
   ]
 }
