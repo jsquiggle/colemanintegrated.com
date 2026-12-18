@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-18T09:53:51Z",
+  "updated": "2026-12-18T15:59:00Z",
   "items": [
+    {
+      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "pubDate": "Fri, 18 Dec 2026 10:00:10 -0500"
+    },
+    {
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500"
+    },
+    {
+      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "pubDate": "Fri, 18 Dec 2026 05:20:40 -0500"
+    },
     {
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -46,21 +61,6 @@
       "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
       "pubDate": "Thu, 17 Dec 2026 09:27:54 -0500"
-    },
-    {
-      "title": "TikTok fined $2 bilion in Europe over addictive design",
-      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-      "pubDate": "Thu, 17 Dec 2026 08:24:48 -0500"
-    },
-    {
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "pubDate": "Thu, 17 Dec 2026 07:21:42 -0500"
-    },
-    {
-      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-      "pubDate": "Thu, 17 Dec 2026 06:19:46 -0500"
     }
   ]
 }
