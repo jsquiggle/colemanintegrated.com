@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-18T20:19:27Z",
+  "updated": "2026-12-18T23:46:29Z",
   "items": [
+    {
+      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "pubDate": "Fri, 18 Dec 2026 17:41:27 -0500"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "pubDate": "Fri, 18 Dec 2026 16:11:31 -0500"
+    },
     {
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
@@ -51,16 +61,6 @@
       "title": "Germany sends Android device alerts to Keenadu malware victims",
       "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
       "pubDate": "Thu, 17 Dec 2026 12:32:37 -0500"
-    },
-    {
-      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-      "pubDate": "Thu, 17 Dec 2026 11:38:25 -0500"
-    },
-    {
-      "title": "FTC seeks $1 billion Google settlement over children\u2019s Gemini privacy",
-      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-      "pubDate": "Thu, 17 Dec 2026 10:29:51 -0500"
     }
   ]
 }
