@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-18T03:05:46Z",
+  "updated": "2026-12-18T09:53:51Z",
   "items": [
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500"
+    },
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "pubDate": "Fri, 18 Dec 2026 03:13:51 -0500"
+    },
     {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
       "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
@@ -51,16 +61,6 @@
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "pubDate": "Thu, 17 Dec 2026 06:19:46 -0500"
-    },
-    {
-      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-      "pubDate": "Thu, 17 Dec 2026 05:00:00 -0500"
-    },
-    {
-      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-      "pubDate": "Wed, 16 Dec 2026 20:34:34 -0500"
     }
   ]
 }
