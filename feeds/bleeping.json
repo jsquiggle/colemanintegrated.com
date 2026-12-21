@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-21T01:44:35Z",
+  "updated": "2026-12-21T08:02:16Z",
   "items": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "pubDate": "Sun, 20 Dec 2026 22:53:54 -0500"
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -56,11 +61,6 @@
       "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "title": "1Password links November security breach to fake job interview",
-      "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "pubDate": "Fri, 18 Dec 2026 03:13:51 -0500"
     }
   ]
 }
