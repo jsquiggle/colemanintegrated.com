@@ -1,7 +1,32 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-21T08:02:16Z",
+  "updated": "2026-12-21T18:00:46Z",
   "items": [
+    {
+      "title": "LastPass warns of new phishing attacks targeting master passwords",
+      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500"
+    },
+    {
+      "title": "Coinbase data breach exposes customer KYC verification information",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500"
+    },
+    {
+      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "pubDate": "Mon, 21 Dec 2026 10:01:11 -0500"
+    },
+    {
+      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
+      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "pubDate": "Mon, 21 Dec 2026 07:56:24 -0500"
+    },
+    {
+      "title": "European railway operator Eurostar discloses data breach",
+      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "pubDate": "Mon, 21 Dec 2026 06:38:02 -0500"
+    },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -36,31 +61,6 @@
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
       "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
       "pubDate": "Fri, 18 Dec 2026 15:12:09 -0500"
-    },
-    {
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "pubDate": "Fri, 18 Dec 2026 14:54:51 -0500"
-    },
-    {
-      "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-      "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-      "pubDate": "Fri, 18 Dec 2026 10:00:10 -0500"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "pubDate": "Fri, 18 Dec 2026 06:24:48 -0500"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "pubDate": "Fri, 18 Dec 2026 05:20:40 -0500"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "pubDate": "Fri, 18 Dec 2026 04:16:32 -0500"
     }
   ]
 }
