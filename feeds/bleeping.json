@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-22T15:08:59Z",
+  "updated": "2026-12-22T20:54:49Z",
   "items": [
+    {
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500"
+    },
+    {
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "pubDate": "Tue, 22 Dec 2026 11:32:08 -0500"
+    },
+    {
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "pubDate": "Tue, 22 Dec 2026 10:36:47 -0500"
+    },
     {
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
@@ -46,21 +61,6 @@
       "title": "Coinbase discloses vendor data breach exposing KYC verification info",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500"
-    },
-    {
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "pubDate": "Mon, 21 Dec 2026 10:01:11 -0500"
-    },
-    {
-      "title": "Nestl\u00e9 data breach exposed information of 1 million accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
-      "pubDate": "Mon, 21 Dec 2026 07:56:24 -0500"
-    },
-    {
-      "title": "European railway operator Eurostar discloses data breach",
-      "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-      "pubDate": "Mon, 21 Dec 2026 06:38:02 -0500"
     }
   ]
 }
