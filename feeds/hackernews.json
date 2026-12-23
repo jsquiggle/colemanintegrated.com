@@ -1,7 +1,27 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-23T14:29:54Z",
+  "updated": "2026-12-23T20:05:31Z",
   "items": [
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "pubDate": "Wed, 23 Dec 2026 22:20:51 +0530"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "pubDate": "Wed, 23 Dec 2026 21:39:00 +0530"
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "pubDate": "Wed, 23 Dec 2026 21:13:25 +0530"
+    },
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "pubDate": "Wed, 23 Dec 2026 20:59:06 +0530"
+    },
     {
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
@@ -41,26 +61,6 @@
       "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
       "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
       "pubDate": "Wed, 23 Dec 2026 13:36:55 +0530"
-    },
-    {
-      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-      "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-      "pubDate": "Tue, 22 Dec 2026 23:12:41 +0530"
-    },
-    {
-      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-      "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-      "pubDate": "Tue, 22 Dec 2026 23:01:20 +0530"
-    },
-    {
-      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-      "pubDate": "Tue, 22 Dec 2026 20:23:38 +0530"
-    },
-    {
-      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-      "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-      "pubDate": "Tue, 22 Dec 2026 17:31:04 +0530"
     }
   ]
 }

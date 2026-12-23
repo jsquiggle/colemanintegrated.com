@@ -1,7 +1,22 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-23T14:29:54Z",
+  "updated": "2026-12-23T20:05:31Z",
   "items": [
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "pubDate": "Wed, 23 Dec 2026 13:33:14 -0500"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "pubDate": "Wed, 23 Dec 2026 12:40:49 -0500"
+    },
+    {
+      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "pubDate": "Wed, 23 Dec 2026 10:00:10 -0500"
+    },
     {
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
@@ -46,21 +61,6 @@
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "pubDate": "Tue, 22 Dec 2026 10:36:47 -0500"
-    },
-    {
-      "title": "Archetyp dark web marketplace admin gets nine years in prison",
-      "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-      "pubDate": "Tue, 22 Dec 2026 07:17:34 -0500"
-    },
-    {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
-      "pubDate": "Tue, 22 Dec 2026 06:11:31 -0500"
-    },
-    {
-      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-      "pubDate": "Tue, 22 Dec 2026 05:05:05 -0500"
     }
   ]
 }
