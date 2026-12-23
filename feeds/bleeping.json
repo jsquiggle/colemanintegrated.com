@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-22T20:54:49Z",
+  "updated": "2026-12-23T00:51:52Z",
   "items": [
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500"
+    },
+    {
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "pubDate": "Tue, 22 Dec 2026 16:25:12 -0500"
+    },
     {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
@@ -51,16 +61,6 @@
       "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
       "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
       "pubDate": "Mon, 21 Dec 2026 14:02:59 -0500"
-    },
-    {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "pubDate": "Mon, 21 Dec 2026 11:01:21 -0500"
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "pubDate": "Mon, 21 Dec 2026 10:26:55 -0500"
     }
   ]
 }
