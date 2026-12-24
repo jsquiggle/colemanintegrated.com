@@ -1,7 +1,27 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-24T06:53:52Z",
+  "updated": "2026-12-24T14:30:12Z",
   "items": [
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "pubDate": "Thu, 24 Dec 2026 09:00:43 -0500"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "pubDate": "Thu, 24 Dec 2026 08:02:50 -0500"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "pubDate": "Thu, 24 Dec 2026 05:50:25 -0500"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "pubDate": "Thu, 24 Dec 2026 04:49:51 -0500"
+    },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
       "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -41,26 +61,6 @@
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
       "pubDate": "Wed, 23 Dec 2026 04:34:17 -0500"
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "pubDate": "Wed, 23 Dec 2026 03:30:49 -0500"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "pubDate": "Tue, 22 Dec 2026 17:32:06 -0500"
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "pubDate": "Tue, 22 Dec 2026 16:25:12 -0500"
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500"
     }
   ]
 }
