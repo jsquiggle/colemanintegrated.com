@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-23T20:05:31Z",
+  "updated": "2026-12-24T00:32:58Z",
   "items": [
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "pubDate": "Wed, 23 Dec 2026 15:56:29 -0500"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "pubDate": "Wed, 23 Dec 2026 15:19:22 -0500"
+    },
     {
       "title": "W3C resets all account passwords after hackers breach its systems",
       "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
@@ -51,16 +61,6 @@
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "pubDate": "Tue, 22 Dec 2026 13:50:58 -0500"
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "pubDate": "Tue, 22 Dec 2026 11:32:08 -0500"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "pubDate": "Tue, 22 Dec 2026 10:36:47 -0500"
     }
   ]
 }
