@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-25T14:23:55Z",
+  "updated": "2026-12-25T19:58:14Z",
   "items": [
+    {
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "pubDate": "Fri, 25 Dec 2026 10:21:32 -0500"
+    },
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
       "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
@@ -56,11 +61,6 @@
       "title": "Game marketplace itch.io discloses data breach affecting early users",
       "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
       "pubDate": "Wed, 23 Dec 2026 08:54:39 -0500"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "pubDate": "Wed, 23 Dec 2026 05:40:05 -0500"
     }
   ]
 }
