@@ -1,7 +1,17 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-26T03:45:06Z",
+  "updated": "2026-12-26T10:42:43Z",
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "pubDate": "Sat, 26 Dec 2026 14:17:44 +0530"
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "pubDate": "Sat, 26 Dec 2026 12:16:11 +0530"
+    },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
       "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -51,16 +61,6 @@
       "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "pubDate": "Thu, 24 Dec 2026 21:32:30 +0530"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "pubDate": "Thu, 24 Dec 2026 19:39:37 +0530"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "pubDate": "Thu, 24 Dec 2026 19:36:20 +0530"
     }
   ]
 }
