@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-26T16:42:28Z",
+  "updated": "2026-12-26T20:33:14Z",
   "items": [
+    {
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "pubDate": "Sat, 26 Dec 2026 11:49:38 -0500"
+    },
     {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -56,11 +61,6 @@
       "title": "W3C resets all account passwords after hackers breach its systems",
       "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "pubDate": "Wed, 23 Dec 2026 13:33:14 -0500"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "pubDate": "Wed, 23 Dec 2026 12:40:49 -0500"
     }
   ]
 }
