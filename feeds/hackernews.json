@@ -1,7 +1,32 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-28T10:09:45Z",
+  "updated": "2026-12-28T20:57:09Z",
   "items": [
+    {
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530"
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530"
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530"
+    },
+    {
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530"
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530"
+    },
     {
       "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
       "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
@@ -36,31 +61,6 @@
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
       "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "pubDate": "Sat, 26 Dec 2026 12:16:11 +0530"
-    },
-    {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "pubDate": "Sat, 26 Dec 2026 03:40:54 +0530"
-    },
-    {
-      "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "pubDate": "Fri, 25 Dec 2026 23:58:52 +0530"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "pubDate": "Fri, 25 Dec 2026 22:49:21 +0530"
-    },
-    {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "pubDate": "Fri, 25 Dec 2026 21:23:47 +0530"
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "pubDate": "Fri, 25 Dec 2026 15:31:01 +0530"
     }
   ]
 }
