@@ -1,7 +1,42 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-29T11:24:27Z",
+  "updated": "2026-12-29T18:58:02Z",
   "items": [
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "pubDate": "Tue, 29 Dec 2026 21:41:48 +0530"
+    },
+    {
+      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "pubDate": "Tue, 29 Dec 2026 21:41:45 +0530"
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530"
+    },
+    {
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530"
+    },
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530"
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "pubDate": "Tue, 29 Dec 2026 17:45:11 +0530"
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "pubDate": "Tue, 29 Dec 2026 17:33:05 +0530"
+    },
     {
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -26,41 +61,6 @@
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
       "pubDate": "Tue, 29 Dec 2026 09:06:54 +0530"
-    },
-    {
-      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-      "pubDate": "Tue, 29 Dec 2026 08:48:00 +0530"
-    },
-    {
-      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-      "pubDate": "Tue, 29 Dec 2026 08:47:05 +0530"
-    },
-    {
-      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-      "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530"
-    },
-    {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530"
-    },
-    {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-      "pubDate": "Mon, 28 Dec 2026 21:57:40 +0530"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "pubDate": "Mon, 28 Dec 2026 21:39:24 +0530"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530"
     }
   ]
 }
