@@ -1,14 +1,49 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-29T03:25:01Z",
+  "updated": "2026-12-29T11:24:27Z",
   "items": [
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "pubDate": "Tue, 29 Dec 2026 13:20:25 +0530"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "pubDate": "Tue, 29 Dec 2026 09:48:04 +0530"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "pubDate": "Tue, 29 Dec 2026 09:37:44 +0530"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "pubDate": "Tue, 29 Dec 2026 09:18:40 +0530"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "pubDate": "Tue, 29 Dec 2026 09:06:54 +0530"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "pubDate": "Tue, 29 Dec 2026 08:48:00 +0530"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users\u2019 GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "pubDate": "Tue, 29 Dec 2026 08:47:05 +0530"
+    },
     {
       "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
       "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
       "pubDate": "Tue, 29 Dec 2026 08:31:25 +0530"
     },
     {
-      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "pubDate": "Mon, 28 Dec 2026 22:30:39 +0530"
     },
@@ -26,41 +61,6 @@
       "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
       "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "pubDate": "Mon, 28 Dec 2026 21:34:50 +0530"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "pubDate": "Mon, 28 Dec 2026 21:17:05 +0530"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "pubDate": "Mon, 28 Dec 2026 11:16:55 +0530"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "pubDate": "Mon, 28 Dec 2026 10:04:56 +0530"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "pubDate": "Mon, 28 Dec 2026 09:46:20 +0530"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "pubDate": "Mon, 28 Dec 2026 09:19:24 +0530"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "pubDate": "Mon, 28 Dec 2026 08:34:29 +0530"
-    },
-    {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-      "pubDate": "Sat, 26 Dec 2026 14:17:44 +0530"
     }
   ]
 }
