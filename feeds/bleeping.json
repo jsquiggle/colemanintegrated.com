@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-29T18:58:02Z",
+  "updated": "2026-12-30T00:04:30Z",
   "items": [
+    {
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "pubDate": "Tue, 29 Dec 2026 15:36:45 -0500"
+    },
+    {
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "pubDate": "Tue, 29 Dec 2026 14:17:32 -0500"
+    },
     {
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -51,16 +61,6 @@
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
       "pubDate": "Mon, 28 Dec 2026 14:59:35 -0500"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "pubDate": "Mon, 28 Dec 2026 10:45:22 -0500"
-    },
-    {
-      "title": "Anthropic removes Claude app system scanner after privacy backlash",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-      "pubDate": "Mon, 28 Dec 2026 10:23:54 -0500"
     }
   ]
 }
