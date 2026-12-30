@@ -1,7 +1,17 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-30T14:48:34Z",
+  "updated": "2026-12-30T20:57:50Z",
   "items": [
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "pubDate": "Wed, 30 Dec 2026 11:31:42 -0500"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "pubDate": "Wed, 30 Dec 2026 10:26:18 -0500"
+    },
     {
       "title": "Apache Software Foundation discloses breach, resets credentials",
       "link": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
@@ -51,16 +61,6 @@
       "title": "Hidden Claude Code data collector used on less than 10% of users",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
       "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500"
-    },
-    {
-      "title": "Red Hat takes Ansible Galaxy offline following security breach",
-      "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "pubDate": "Tue, 29 Dec 2026 07:28:42 -0500"
-    },
-    {
-      "title": "Microsoft Defender fails to block malicious sites on iPhones",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
-      "pubDate": "Tue, 29 Dec 2026 05:56:50 -0500"
     }
   ]
 }
