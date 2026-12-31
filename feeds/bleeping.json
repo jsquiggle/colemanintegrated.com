@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-30T20:57:50Z",
+  "updated": "2026-12-31T01:29:05Z",
   "items": [
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "pubDate": "Wed, 30 Dec 2026 17:47:28 -0500"
+    },
     {
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
@@ -56,11 +61,6 @@
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "pubDate": "Tue, 29 Dec 2026 10:00:16 -0500"
-    },
-    {
-      "title": "Hidden Claude Code data collector used on less than 10% of users",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "pubDate": "Tue, 29 Dec 2026 09:43:10 -0500"
     }
   ]
 }
