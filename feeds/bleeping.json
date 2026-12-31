@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2026-12-31T16:35:09Z",
+  "updated": "2026-12-31T22:24:30Z",
   "items": [
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "pubDate": "Thu, 31 Dec 2026 15:56:54 -0500"
+    },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -56,11 +61,6 @@
       "title": "Coinbase says Christmas Day hack didn't affect customer funds",
       "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "pubDate": "Wed, 30 Dec 2026 04:16:32 -0500"
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "pubDate": "Wed, 30 Dec 2026 03:14:11 -0500"
     }
   ]
 }
