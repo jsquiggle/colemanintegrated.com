@@ -1,7 +1,17 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2026-12-31T01:29:05Z",
+  "updated": "2026-12-31T08:21:33Z",
   "items": [
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "pubDate": "Thu, 31 Dec 2026 06:48:44 +0530"
+    },
     {
       "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
       "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
@@ -51,16 +61,6 @@
       "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
       "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
       "pubDate": "Tue, 29 Dec 2026 21:37:53 +0530"
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "pubDate": "Tue, 29 Dec 2026 18:16:39 +0530"
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "pubDate": "Tue, 29 Dec 2026 18:01:15 +0530"
     }
   ]
 }
