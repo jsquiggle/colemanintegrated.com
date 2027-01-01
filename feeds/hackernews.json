@@ -1,7 +1,17 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2027-01-01T10:39:53Z",
+  "updated": "2027-01-01T18:38:32Z",
   "items": [
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "pubDate": "Fri, 01 Jan 2027 17:00:00 +0530"
+    },
+    {
+      "title": "ProjectDiscovery\u2019s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "pubDate": "Fri, 01 Jan 2027 16:50:28 +0530"
+    },
     {
       "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
       "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
@@ -51,16 +61,6 @@
       "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
       "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
       "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530"
-    },
-    {
-      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
-      "pubDate": "Thu, 31 Dec 2026 07:47:50 +0530"
-    },
-    {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "pubDate": "Thu, 31 Dec 2026 06:48:44 +0530"
     }
   ]
 }

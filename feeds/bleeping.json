@@ -1,7 +1,12 @@
 {
   "source": "https://www.bleepingcomputer.com/feed/",
-  "updated": "2027-01-01T10:39:53Z",
+  "updated": "2027-01-01T18:38:32Z",
   "items": [
+    {
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "pubDate": "Fri, 01 Jan 2027 08:31:39 -0500"
+    },
     {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
@@ -56,11 +61,6 @@
       "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
       "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
       "pubDate": "Wed, 30 Dec 2026 07:51:52 -0500"
-    },
-    {
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "pubDate": "Wed, 30 Dec 2026 04:16:32 -0500"
     }
   ]
 }
