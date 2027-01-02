@@ -1,7 +1,12 @@
 {
   "source": "https://thehackernews.com/feeds/posts/default?alt=rss",
-  "updated": "2027-01-02T00:22:14Z",
+  "updated": "2027-01-02T06:52:42Z",
   "items": [
+    {
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "pubDate": "Sat, 02 Jan 2027 07:22:58 +0530"
+    },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
       "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
@@ -56,11 +61,6 @@
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "pubDate": "Thu, 31 Dec 2026 14:18:35 +0530"
-    },
-    {
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "pubDate": "Thu, 31 Dec 2026 14:04:19 +0530"
     }
   ]
 }
